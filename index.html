@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My First Web Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f9f9f9;
+            background-image: url('flat-lay-workstation-with-copy-space-laptop.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        h1 {
+            color: gold;
+            text-align: center;
+            font-size: 36px;
+        }
+
+        p {
+            color: white;
+            font-size: 18px;
+            text-align: center;
+        }
+
+        .login-box {
+            background-color: rgba(0, 0, 0, 0.6);
+            max-width: 300px;
+            margin: 40px auto;
+            padding: 20px;
+            border-radius: 10px;
+            color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+
+        .login-box h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: gold;
+        }
+
+        .login-box input[type="text"],
+        .login-box input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .login-box input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background-color: gold;
+            color: black;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            margin: 8px;
+        }
+
+        .login-box input[type="submit"]:hover {
+            background-color: darkorange;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome TO TCS</h1>
+    
+    <p>Learning web development is fun and creative!</p>
+
+    <div class="login-box">
+        <h2>Login</h2>
+        <form>
+            <input type="text" placeholder="Username" name="username" required>
+            <input type="password" placeholder="Password" name="password" required>
+            <input type="submit" value="Login">
+            <a href="index.html" style="color: red;">go the index</a>
+            <a href="index.html" target="_blank">opem</a>
+        </form>
+    </div>
+
+</body>
+</html>

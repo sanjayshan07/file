@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Student Portfolio</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background-color: #4a90e2;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        h2 {
+            color: #4a90e2;
+            border-bottom: 2px solid #4a90e2;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+        .about-me img {
+            max-width: 150px;
+            border-radius: 50%;
+            float: left;
+            margin-right: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+        }
+        .skills ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .project {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+        }
+        .project h3 {
+            margin-top: 0;
+        }
+        footer {
+            background-color: #4a90e2;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 50px;
+        }
+        .contact-info {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Sanjay 
+
+    </h1>
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="about" class="about-me">
+    <h2>About Me</h2>
+    <img src="IMG_20241018_101007.jpg" alt="ERROR" />
+    <p>Hello! I am Sanjay, a passionate student of computer science with a love for web development, programming, and problem-solving. I enjoy learning new technologies and applying them in creative projects.</p>
+</section>
+
+<section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Python and Java</li>
+        <li>React and Node.js</li>
+        <li>Database Management (MySQL, MongoDB)</li>
+        <li>Version Control (Git)</li>
+    </ul>
+</section>
+
+<section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project">
+        <h3>Personal Portfolio Website</h3>
+        <p>Designed and developed a responsive portfolio website to showcase my projects and skills using HTML, CSS, and JavaScript.</p>
+        <a href="https://github.com/sanjayshan07/Retro.git" target="_blank">View on GitHub</a>
+    </div>
+    <div class="project">
+        <h3>Weather App</h3>
+        <p>Built a weather application using React that fetches data from an API to display current weather conditions.</p>
+        <a href="https://github.com/johndoe/weather-app" target="_blank">View on GitHub</a>
+    </div>
+    <div class="project">
+        <h3>Library Management System</h3>
+        <p>Developed a desktop application using Java to manage books, users, and loans for a small library.</p>
+        <a href="https://github.com/sanjayshan07/task1.git" target="_blank">View on GitHub</a>
+    </div>
+</section>
+
+<section id="contact" class="contact-info">
+    <h2>Contact</h2>
+    <p>Email: sanajayslgs66.com</p>
+    <p>Phone: +91 8825838587</p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/johndoe" target="_blank">linkedin.com/in/johndoe</a></p>
+</section>
+
+<footer>
+    <p>&copy; 2025 John Doe. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
